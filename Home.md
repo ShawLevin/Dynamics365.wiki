@@ -6,8 +6,10 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Sign up for a free Dynamics 365 trial. 
 
 # Resources
-* CRM Roadmap
-* CRM Blog (PowerObjects)
+* [CRM Roadmap](https://roadmap.dynamics.com/)
+* [CRM (Blog)](http://www.powerobjects.com/blog/)
+* [CRM Book (PowerObjects)](http://crmbook.powerobjects.com/)
+* [Philly CRM Meetup](https://www.meetup.com/Philly-Microsoft-Dynamics-CRM-Group/)
 * CRM User Group
 * CRM Forums
 
