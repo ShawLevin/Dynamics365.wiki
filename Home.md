@@ -31,6 +31,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Case Study Overview
 * CRM Landscape
 * Dynamics 365 Ecosystem
+
 ## Architecture
 * XRM / Solutions
 * Data Model
