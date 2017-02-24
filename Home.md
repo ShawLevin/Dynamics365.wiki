@@ -34,15 +34,18 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 ## Architecture
 * XRM / Solutions
 * Data Model
+
 ## CRM Features
 * Users and Security
 * Data - sample, import, templates, duplicates, bulk deletes, etc.
 * Forms and Grids
 * Reports and Visualizations - views, report wizard, relationship insights, etc.
+
 ## Configuration
 * Forms - format, fields, mobile, roles, etc.
 * Data (Fields) - adding fields, field types, relationships, database, etc.
 * Data (Entities) - new entity, special entities (Address, Activity, Connections), etc.
+
 ## Development
 * Dev Tools
 * Customize Business Rules
@@ -53,6 +56,9 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * HTML
 * Solutions / Promotions / DevOps
 * Performance / Diagnostics / Errors
+
+## Integrations
 * Data Migration / ETL Tools
 * Apps (PowerBI, Flow, Outlook)
-* Questions
+
+## Questions
