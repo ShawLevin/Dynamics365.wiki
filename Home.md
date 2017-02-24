@@ -15,7 +15,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [LinkedIn Group - Dynamics 365](https://www.linkedin.com/groups/21231)
 * [LinkedIn Group - CRM UG](https://www.linkedin.com/groups/1224317)
 
-## Dev Tools
+# Dev Tools
 
 * [XRM Toolbox](http://www.xrmtoolbox.com/)
 * [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
@@ -23,8 +23,11 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [FetchXML Toolbox](http://fxb.xrmtoolbox.com/)
 * [CRM for LinqPad](https://github.com/kenakamu/CRMLinqPadDriverWebAPI)
 * [Sparkle XRM](http://www.sparklexrm.com/s/default.html)
-## Agenda
+
+# Agenda
+
 ## Overview
+
 * Case Study Overview
 * CRM Landscape
 * Dynamics 365 Ecosystem
