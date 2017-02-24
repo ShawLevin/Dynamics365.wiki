@@ -10,3 +10,6 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * CRM Blog (PowerObjects)
 * CRM User Group
 * CRM Forums
+
+# Dev Tools
+* [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
