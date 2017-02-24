@@ -21,6 +21,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [CRM Dev Extensions for VS](https://github.com/jlattimer/CRMDeveloperExtensions)
 * [FetchXML Toolbox](http://fxb.xrmtoolbox.com/)
 * [CRM for LinqPad](https://github.com/kenakamu/CRMLinqPadDriverWebAPI)
+* [Sparkle XRM](http://www.sparklexrm.com/s/default.html)
 
 # Agenda
 * Case Study Overview
