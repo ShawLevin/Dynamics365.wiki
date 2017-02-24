@@ -10,7 +10,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [CRM (Blog)](http://www.powerobjects.com/blog/)
 * [CRM Book (PowerObjects)](http://crmbook.powerobjects.com/)
 * [Philly CRM Meetup](https://www.meetup.com/Philly-Microsoft-Dynamics-CRM-Group/)
-* [CRM User Group ($$$)(https://www.crmug.com/home)
+* [CRM User Group ($$$)](https://www.crmug.com/home)
 * CRM Forums
 
 # Dev Tools
