@@ -37,7 +37,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Data Model
 
 ## CRM Features
-* Users and Security
+* Users / Security / Auditing
 * Data - sample, import, templates, duplicates, bulk deletes, etc.
 * Forms and Grids
 * Reports and Visualizations - views, report wizard, relationship insights, etc.
@@ -53,7 +53,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Business Processes
 * Dialogs and Workflows
 * JS + Mobile
-* Plugin / Actions
+* Plugin / Actions / Plugin Logs
 * HTML
 * Solutions / Promotions / DevOps
 * Performance / Diagnostics / Errors
