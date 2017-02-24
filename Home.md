@@ -14,7 +14,9 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [CRM Forums](https://community.dynamics.com/crm/)
 * [LinkedIn Group - Dynamics 365](https://www.linkedin.com/groups/21231)
 * [LinkedIn Group - CRM UG](https://www.linkedin.com/groups/1224317)
+
 ## Dev Tools
+
 * [XRM Toolbox](http://www.xrmtoolbox.com/)
 * [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
 * [CRM Dev Extensions for VS](https://github.com/jlattimer/CRMDeveloperExtensions)
