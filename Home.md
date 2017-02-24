@@ -14,6 +14,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [CRM Forums](https://community.dynamics.com/crm/)
 * [LinkedIn Group - Dynamics 365](https://www.linkedin.com/groups/21231)
 * [LinkedIn Group - CRM UG](https://www.linkedin.com/groups/1224317)
+* Training Resources
 
 # Dev Tools
 
