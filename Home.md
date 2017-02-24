@@ -15,3 +15,27 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 # Dev Tools
 * [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
+
+# Agenda
+* Case Study Overview
+* CRM Landscape and Dynamics vs Salesforce
+* Dynamics 365 Ecosystem
+* CRM and XRM and Architecture
+* Data Model
+* Users and Security
+* Edit Form + Mobile and Roles
+* Add Field + Database
+* Add Entity
+* Keys and Relationships
+* Customize Business Rules
+* Business Processes
+* Dialogs and Workflows
+* Dev Tools
+* JS + Mobile
+* Plugin / Actions
+* HTML
+* Solutions / Promotions / DevOps
+* Performance / Diagnostics / Errors
+* Data Migration / ETL Tools
+* Apps (PowerBI, Flow, Outlook)
+* Questions
