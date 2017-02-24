@@ -24,20 +24,27 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [Sparkle XRM](http://www.sparklexrm.com/s/default.html)
 
 # Agenda
+## Overview
 * Case Study Overview
-* CRM Landscape and Dynamics vs Salesforce
+* CRM Landscape
 * Dynamics 365 Ecosystem
-* CRM and XRM and Architecture
+## Architecture
+* XRM / Solutions
 * Data Model
+## CRM Features
 * Users and Security
-* Edit Form + Mobile and Roles
-* Add Field + Database
-* Add Entity
-* Keys and Relationships
+* Data - sample, import, templates, duplicates, bulk deletes, etc.
+* Forms and Grids
+* Reports and Visualizations - views, report wizard, relationship insights, etc.
+## Configuration
+* Forms - format, fields, mobile, roles, etc.
+* Data (Fields) - adding fields, field types, relationships, database, etc.
+* Data (Entities) - new entity, special entities (Address, Activity, Connections), etc.
+## Development
+* Dev Tools
 * Customize Business Rules
 * Business Processes
 * Dialogs and Workflows
-* Dev Tools
 * JS + Mobile
 * Plugin / Actions
 * HTML
