@@ -11,7 +11,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * [CRM Book (PowerObjects)](http://crmbook.powerobjects.com/)
 * [Philly CRM Meetup](https://www.meetup.com/Philly-Microsoft-Dynamics-CRM-Group/)
 * [CRM User Group ($$$)](https://www.crmug.com/home)
-* CRM Forums
+* [CRM Forums](https://community.dynamics.com/crm/)
 
 # Dev Tools
 * [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
