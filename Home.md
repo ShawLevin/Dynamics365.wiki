@@ -32,7 +32,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 ## Overview
 
-* Why a CRM?
+* Why Dynamics?
 * CRM Landscape
 * Dynamics 365 Ecosystem
 
