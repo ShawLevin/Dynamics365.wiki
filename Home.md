@@ -18,6 +18,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 # Dev Tools
 
+* [Dynamics 365 SDK](https://www.microsoft.com/en-us/download/details.aspx?id=50032)
 * [XRM Toolbox](http://www.xrmtoolbox.com/)
 * [Chrome Extension](https://crmfunda.wordpress.com/2017/02/21/chrome-extension-for-dynamics-365/)
 * [CRM Dev Extensions for VS](https://github.com/jlattimer/CRMDeveloperExtensions)
