@@ -43,15 +43,16 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 ## CRM Features
 * Admin Center
-* Users / Security / Auditing
-* Data - sample, import, templates, duplicates, bulk deletes, etc.
-* Forms and Grids
-* Reports and Visualizations - views, report wizard, relationship insights, etc.
+* Security - O365 Users/Groups, Business Units, Teams, Roles, Hierarchy/Position, FLS, etc.
+* Data - sample, auditing import, templates, duplicates, bulk deletes, etc.
+* Forms and Grids - standard, mobile, quick, editable, etc.
+* Reports and Visualizations - views, report wizard, FetchXML, relationship insights, etc.
 
 ## Configuration
 * Forms - format, fields, mobile, roles, etc.
 * Data (Fields) - primary attribute, adding fields, field types, relationships, database, etc.
 * Data (Entities) - new entity, special entities (Address, Activity, Connections), etc.
+* Documents - turning on, allowed extensions, SharePoint, etc.
 
 ## Development
 * Dev Tools
