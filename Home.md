@@ -47,7 +47,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 ## Configuration
 * Forms - format, fields, mobile, roles, etc.
-* Data (Fields) - adding fields, field types, relationships, database, etc.
+* Data (Fields) - primary attribute, adding fields, field types, relationships, database, etc.
 * Data (Entities) - new entity, special entities (Address, Activity, Connections), etc.
 
 ## Development
