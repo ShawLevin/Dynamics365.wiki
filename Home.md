@@ -31,7 +31,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 ## Overview
 
-* Case Study Overview
+* Why a CRM?
 * CRM Landscape
 * Dynamics 365 Ecosystem
 
@@ -41,6 +41,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Data Model
 
 ## CRM Features
+* Admin Center
 * Users / Security / Auditing
 * Data - sample, import, templates, duplicates, bulk deletes, etc.
 * Forms and Grids
