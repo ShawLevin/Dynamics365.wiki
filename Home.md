@@ -36,7 +36,8 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Dynamics 365 Ecosystem
 
 ## Architecture
-* XRM / Solutions
+* [Dynamics Architecture](https://msdn.microsoft.com/en-us/library/gg327974.aspx)
+* [XRM / Solutions](https://msdn.microsoft.com/en-us/library/gg334576.aspx#BKMK_UnmanagedandManagedSolutions)
 * Data Model
 
 ## CRM Features
