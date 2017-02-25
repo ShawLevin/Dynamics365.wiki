@@ -57,8 +57,8 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 * Customize Business Rules
 * Business Processes
 * Dialogs and Workflows
-* JS + Mobile
-* Plugin / Actions / Plugin Logs
+* JS / Mobile / [JS Reference](https://msdn.microsoft.com/en-us/library/gg328255.aspx)
+* Plugin / Actions / Plugin Logs / [Messages](https://msdn.microsoft.com/en-us/library/gg328576.aspx)
 * HTML
 * Solutions / Promotions / DevOps
 * Performance / Diagnostics / Errors
