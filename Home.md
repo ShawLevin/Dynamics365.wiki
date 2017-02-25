@@ -64,6 +64,7 @@ Welcome to the Dynamics365 wiki! This is being used for a talk at the Philly.NET
 
 ## Integrations
 * Data Migration / ETL Tools
-* Apps (PowerBI, Flow, Outlook)
+* Apps (Outlook, PowerBI, Apps, etc)
+* Portals
 
 ## Questions
